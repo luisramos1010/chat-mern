@@ -1,0 +1,9 @@
+{
+  "name": "@deco/workers-runtime",
+  "version": "0.6.1",
+  "exports": {
+    ".": "./src/index.ts",
+    "./mastra": "./src/mastra.ts",
+    "./client": "./src/client.ts"
+  }
+}
